@@ -1,4 +1,4 @@
-### Navigatie
+### Menu
 - [Home](Home)
 - [Manuals](Manuals)
 - [Showcase](Showcase)
